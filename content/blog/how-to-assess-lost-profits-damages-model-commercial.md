@@ -1,4 +1,5 @@
 ---
+seoTitle: "Assessing a Lost Profits Damages Model"
 title: "How to Assess a Lost Profits Damages Model in Commercial Litigation"
 description: "How attorneys can assess a lost profits damages model in commercial litigation: projected revenue, profit margins, avoided costs, causation, the loss period, mitigation and source records."
 date: "2026-10-13"

@@ -1,4 +1,5 @@
 ﻿---
+seoTitle: "Valuation Assumptions in Shareholder Disputes"
 title: "Common Valuation Assumptions to Examine in Shareholder and Partnership Disputes"
 description: "Key business valuation assumptions attorneys should examine in shareholder and partnership disputes, from revenue growth and margins to discount rates and ownership interests."
 date: "2026-09-25"
