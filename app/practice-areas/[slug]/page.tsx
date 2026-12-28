@@ -11,6 +11,8 @@ import { InternalLinksSection } from "@/components/seo/InternalLinksSection";
 import {
   getPracticeArea,
 } from "@/lib/data/practice-areas";
+import { depth } from "@/lib/data/depth";
+import { ServiceContent } from "@/components/ServiceContent";
 import { photoFor } from "@/lib/page-photos";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -20,8 +22,8 @@ export async function generateMetadata({ params }: Props) {
   const area = getPracticeArea(slug);
   if (!area) return {};
   return buildMetadata({
-    title: `${area.title} | Lawson Forensic USA`,
-    description: area.shortDescription,
+    title: area.metaTitle ?? `${area.title} | Lawson Forensic USA`,
+    description: area.metaDescription ?? area.shortDescription,
     path: `/practice-areas/${slug}`,
   });
 }
@@ -60,6 +62,11 @@ export default async function PracticeAreaPage({ params }: Props) {
             <p key={i}>{p}</p>
           ))}
         </Prose>
+        {depth[slug] ? (
+          <div className="mt-10">
+            <ServiceContent blocks={depth[slug].blocks} />
+          </div>
+        ) : null}
         <h2 className="mt-12 font-serif text-2xl font-semibold text-ink">
           Frequently asked questions
         </h2>

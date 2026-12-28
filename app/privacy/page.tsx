@@ -21,11 +21,11 @@ export default function PrivacyPage() {
           <h2>Who we are</h2>
           <p>
             {SITE_NAME} ({SITE_EMAIL}) is the data controller for personal data collected
-            through this website and in connection with forensic accounting instructions.
+            through this website and in connection with forensic accounting engagements.
           </p>
           <h2>What data we collect</h2>
           <p>
-            We may collect: name, organisation, email, phone, and matter details submitted
+            We may collect: name, organization, email, phone, and matter details submitted
             via our contact form; technical data such as IP address and browser type when
             you use our website; and cookie data as described in our{" "}
             <Link href="/cookies" className="text-copper hover:underline">
@@ -35,15 +35,15 @@ export default function PrivacyPage() {
           </p>
           <h2>Lawful basis and purposes</h2>
           <p>
-            We process personal data to respond to enquiries (legitimate interests /
-            pre-contract), to perform professional services you instruct (contract), and to
+            We process personal data to respond to inquiries (legitimate interests /
+            pre-contract), to perform professional services you retain us for (contract), and to
             comply with legal obligations. We do not sell personal data.
           </p>
           <h2>Retention</h2>
           <p>
-            Enquiry data is retained only as long as needed to assess and respond to your
-            enquiry, and in line with professional record-keeping requirements where an
-            instruction proceeds.
+            Inquiry data is retained only as long as needed to assess and respond to your
+            inquiry, and in line with professional record-keeping requirements where an
+            engagement proceeds.
           </p>
           <h2>Your rights</h2>
           <p>

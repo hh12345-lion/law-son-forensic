@@ -24,3 +24,8 @@
 
 [functions]
   directory = "netlify/functions"
+
+# Public values and the build cache were tripping Netlify's secret scan and blocking deploys.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "GOOGLE_SHEET_TAB_NAME,NEXT_PUBLIC_SITE_URL"
+  SECRETS_SCAN_OMIT_PATHS = ".netlify/.next/cache/**,.next/cache/**"

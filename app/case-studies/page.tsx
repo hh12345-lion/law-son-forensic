@@ -8,7 +8,8 @@ import { caseStudies } from "@/lib/data/case-studies";
 import { photoFor } from "@/lib/page-photos";
 
 export const metadata = buildMetadata({
-  title: "Example Engagements | Lawson Forensic Forensic Accounting USA",
+  // Previously: title: "Example Engagements | Lawson Forensic Forensic Accounting USA"
+  title: "Forensic Accounting Cases: Worked Examples",
   description:
     "Illustrative examples of how forensic accounting engagements are approached across commercial disputes, shareholder claims, fraud investigations, and marital dissolution.",
   path: "/case-studies",
@@ -26,7 +27,7 @@ export default function CaseStudiesPage() {
       <PageHero
         photo={photoFor("/case-studies")}
         title="Example Engagements"
-        subtitle="Illustrative scenarios showing how typical forensic accounting instructions are scoped and approached."
+        subtitle="Illustrative scenarios showing how typical forensic accounting engagements are scoped and approached."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Example Engagements" },
@@ -58,7 +59,7 @@ export default function CaseStudiesPage() {
                 </div>
                 <div>
                   <h3 className="text-sm font-semibold uppercase tracking-wide text-copper">
-                    Typical instruction
+                    Typical engagement
                   </h3>
                   <p className="mt-1">{study.instruction}</p>
                 </div>

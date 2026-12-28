@@ -39,6 +39,20 @@ export function ServiceContent({ blocks }: { blocks: ServiceContentBlock[] }) {
             </div>
           );
         }
+        if (block.type === "sources") {
+          return (
+            <div key={i} className="text-sm text-body">
+              <h2 className="font-semibold text-ink">{block.heading}</h2>
+              <ul className="mt-2 space-y-1">
+                {block.links.map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} className="text-copper underline">{l.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        }
         return (
           <ResponsiveTable
             key={i}

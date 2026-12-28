@@ -10,7 +10,7 @@ import { photoFor } from "@/lib/page-photos";
 export const metadata = buildMetadata({
   title: "Contact Lawson Forensic | U.S. Forensic Accounting & Expert Witness",
   description:
-    "Contact Lawson Forensic to discuss a forensic accounting instruction. Law firms and businesses across the United States welcome.",
+    "Contact Lawson Forensic to discuss a forensic accounting engagement. Law firms and businesses across the United States welcome.",
   path: "/contact",
 });
 
@@ -59,7 +59,7 @@ export default function ContactPage() {
               </a>
             </p>
             <h3 className="mt-8 font-serif text-base font-semibold text-ink">
-              Why instruct Lawson Forensic
+              Why retain Lawson Forensic
             </h3>
             <ul className="mt-4 space-y-3">
               {trustPoints.map((point) => (

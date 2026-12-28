@@ -9,14 +9,14 @@ import { photoFor } from "@/lib/page-photos";
 export const metadata = buildMetadata({
   title: "How We Work | The Lawson Forensic Approach",
   description:
-    "How Lawson Forensic approaches each engagement, from initial instruction through to expert report and oral testimony. Senior-led, clear, and defensible.",
+    "How Lawson Forensic approaches each engagement, from first contact to expert report and oral testimony. Senior-led, clear, and defensible.",
   path: "/how-we-work",
 });
 
 const principles = [
   {
     title: "Senior involvement throughout",
-    text: "Instructions are accepted by a senior forensic accountant and remain under their direct responsibility throughout, from initial review to expert report and oral testimony. Work is not delegated to a junior team.",
+    text: "Engagements are accepted by a senior forensic accountant and remain under their direct responsibility throughout, from initial review to expert report and oral testimony. Work is not delegated to a junior team.",
   },
   {
     title: "Independence above all else",
@@ -37,12 +37,13 @@ const principles = [
 ];
 
 const steps = [
-  { step: "1", title: "Initial contact", text: "Discuss the matter, confirm scope and availability, check conflicts. Same day response." },
-  { step: "2", title: "Conflicts check", text: "Full conflicts check against existing clients and instructions before any work begins." },
-  { step: "3", title: "Letter of instruction", text: "Review the instruction letter, raise queries if scope needs clarification, and confirm acceptance in writing." },
+  // Previously: { step: "1", title: "Initial contact", text: "Discuss the matter, confirm scope and availability, check conflicts. Same day response." },
+  { step: "1", title: "Initial contact", text: "Discuss the matter, confirm scope and availability, check conflicts." },
+  { step: "2", title: "Conflicts check", text: "Full conflicts check against existing clients and engagements before any work begins." },
+  { step: "3", title: "Engagement letter", text: "Review the engagement letter, raise queries if scope needs clarification, and confirm acceptance in writing." },
   { step: "4", title: "Document review", text: "Receive and review all relevant financial documents. Request additional materials if needed." },
   { step: "5", title: "Analysis", text: "Conduct the forensic analysis, applying appropriate methodology, testing assumptions, identifying any matters outside our expertise." },
-  { step: "6", title: "Expert report", text: "Draft, review, and finalise the expert report for applicable federal or state proceedings. Provide preliminary advice note if requested before formal report." },
+  { step: "6", title: "Expert report", text: "Draft, review, and finalize the expert report for applicable federal or state proceedings. Provide preliminary advice note if requested before formal report." },
   { step: "7", title: "Deposition and trial testimony", text: "Respond to discovery; attend expert conferences; testify at deposition and trial if required." },
 ];
 
@@ -85,7 +86,7 @@ export default function HowWeWorkPage() {
 
       <Section alt>
         <h2 className="font-serif text-2xl font-semibold text-ink md:text-3xl">
-          From Instruction to Report
+          From Engagement to Report
         </h2>
         <ol className="mt-8 space-y-4">
           {steps.map((s) => (

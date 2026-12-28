@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buildMetadata } from "@/lib/metadata";
 import {
@@ -11,8 +12,7 @@ import { Section } from "@/components/Section";
 import { CTASection } from "@/components/CTASection";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { ServiceContent } from "@/components/ServiceContent";
-import { getService, servicePath } from "@/lib/data/services";
-import { siteFaqs } from "@/lib/data/faq";
+import { getService, getServiceBlocks, getServiceFaqs, servicePath } from "@/lib/data/services";
 import { photoFor } from "@/lib/page-photos";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -34,6 +34,8 @@ export default async function ServicePage({ params }: Props) {
   if (!service) notFound();
 
   const path = servicePath(slug);
+  // Previously: the same general questions (siteFaqs) on every service page. They are still on /faq.
+  const faqs = getServiceFaqs(slug);
   const serviceSchema = servicePageSchema(slug);
 
   return (
@@ -46,12 +48,12 @@ export default async function ServicePage({ params }: Props) {
             { name: service.title, path },
           ]),
           ...(serviceSchema ? [serviceSchema] : []),
-          faqPageSchema(siteFaqs),
+          faqPageSchema(faqs),
         ]}
       />
       <PageHero
         photo={photoFor(`/services/${slug}`)}
-        title={service.title}
+        title={service.h1 ?? service.title}
         subtitle={service.description}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -61,7 +63,7 @@ export default async function ServicePage({ params }: Props) {
       />
 
       <Section>
-        <ServiceContent blocks={service.blocks} />
+        <ServiceContent blocks={getServiceBlocks(service)} />
       </Section>
 
       <Section alt>
@@ -69,11 +71,11 @@ export default async function ServicePage({ params }: Props) {
           Frequently asked questions
         </h2>
         <p className="mt-2 max-w-2xl text-body">
-          Common questions about instructing Lawson Forensic and our forensic
-          accounting services.
+          {/* Previously: Common questions about instructing Lawson Forensic and our forensic accounting services. */}
+          For fees, timing and how to retain us, see our <Link href="/faq" className="text-copper underline">general questions</Link>.
         </p>
         <div className="mt-8">
-          <FAQAccordion faqs={siteFaqs} />
+          <FAQAccordion faqs={faqs} />
         </div>
       </Section>
 

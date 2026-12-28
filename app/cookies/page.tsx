@@ -35,7 +35,7 @@ export default function CookiesPage() {
           <h3>Analytics cookies</h3>
           <p>
             With your consent, we may use tools such as Google Analytics to understand how
-            visitors use our website. IP anonymisation is enabled where supported.
+            visitors use our website. IP anonymization is enabled where supported.
           </p>
           <h3>Marketing cookies</h3>
           <p>

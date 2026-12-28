@@ -13,7 +13,7 @@ import { photoFor } from "@/lib/page-photos";
 export const metadata = buildMetadata({
   title: "FAQ | Lawson Forensic Forensic Accounting USA",
   description:
-    "Frequently asked questions about Lawson Forensic's forensic accounting and expert witness services: how to instruct us, what to expect, and our approach.",
+    "Frequently asked questions about Lawson Forensic's forensic accounting and expert witness services: how to retain us, what to expect, and our approach.",
   path: "/faq",
 });
 

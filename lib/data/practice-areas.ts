@@ -5,6 +5,8 @@ export type PracticeArea = {
   title: string;
   shortDescription: string;
   h1: string;
+  metaTitle?: string;
+  metaDescription?: string;
   paragraphs: string[];
   faqs: FAQ[];
 };
@@ -71,7 +73,8 @@ export const practiceAreas: PracticeArea[] = [
     paragraphs: [
       "Lawson Forensic assists law firms, businesses, and defense teams with fraud investigation, civil fraud recovery support, asset tracing, employee and corporate fraud matters, civil forfeiture analysis, and support in DOJ and SEC investigations. Our investigations are proportionate, evidence-focused, and designed to establish or disprove suspicion through rigorous financial records analysis.",
       "Where engaged through counsel, investigation reports may be protected by attorney-client privilege until the client decides to disclose. We discuss at the outset whether the engagement is an investigation, consulting expert role, or testifying expert role.",
-      "In criminal and forfeiture matters, we produce expert reports challenging government benefit calculations, tracing assets, and reconstructing financial records where the quantum of alleged criminal proceeds is contested.",
+      // Previously: "In criminal and forfeiture matters, we produce expert reports challenging government benefit calculations, tracing assets, and reconstructing financial records where the quantum of alleged criminal proceeds is contested.",
+      "In criminal and forfeiture matters, we produce expert reports testing the government’s proceeds calculations, tracing assets, and reconstructing financial records where the quantum of alleged criminal proceeds is contested.",
     ],
     faqs: [
       {
@@ -95,7 +98,7 @@ export const practiceAreas: PracticeArea[] = [
     h1: "Marital Dissolution",
     paragraphs: [
       "Lawson Forensic provides forensic accounting and expert witness services in marital dissolution proceedings, including business valuations, financial disclosure review, hidden asset and income investigation, add-backs analysis, and liquidity assessment. We understand the particular requirements of family court expert evidence and the importance of clear, accessible reporting for judges and parties.",
-      "Marital business valuations require specific adjustments compared to commercial valuations, particularly the distinction between personal and enterprise goodwill, and liquidity analysis establishing whether the business can fund a distribution without jeopardising operations.",
+      "Marital business valuations require specific adjustments compared to commercial valuations, particularly the distinction between personal and enterprise goodwill, and liquidity analysis establishing whether the business can fund a distribution without jeopardizing operations.",
       "We are available for jointly retained expert appointments, as well as party-retained roles, and understand the joint engagement letter and discovery processes common in family court matters.",
     ],
     faqs: [
@@ -103,7 +106,7 @@ export const practiceAreas: PracticeArea[] = [
         question:
           "Does Lawson Forensic accept jointly retained appointments in family matters?",
         answer:
-          "Yes. We are available for jointly retained expert appointments where both parties agree on a single forensic accountant. We understand the particular requirements of joint instructions in marital dissolution proceedings, including agreed scope and discovery timelines.",
+          "Yes. We are available for jointly retained expert appointments where both parties agree on a single forensic accountant. We understand the particular requirements of joint engagements in marital dissolution proceedings, including agreed scope and discovery timelines.",
       },
       {
         question:
@@ -121,7 +124,7 @@ export const practiceAreas: PracticeArea[] = [
     h1: "Personal Injury & Medical Malpractice",
     paragraphs: [
       "Lawson Forensic provides lost earnings and economic damages expert evidence in personal injury and medical malpractice claims. Our reports cover past wage loss, future earning capacity using appropriate present-value methodology, fringe benefits and retirement loss, and analysis of self-employed and business-owner earnings.",
-      "Self-employed and owner-managed business earnings require specific forensic analysis: establishing pre-incident maintainable earnings from tax returns and accounts, addressing business trajectory, and analysing any business impact separate from the personal injury. We have extensive experience in self-employed damages quantification.",
+      "Self-employed and owner-managed business earnings require specific forensic analysis: establishing pre-incident maintainable earnings from tax returns and accounts, addressing business trajectory, and analyzing any business impact separate from the personal injury. We have extensive experience in self-employed damages quantification.",
       "We work with plaintiff and defense counsel in state and federal litigation, producing clear reports that translate complex earnings analysis into conclusions the trier of fact can apply.",
     ],
     faqs: [
@@ -135,7 +138,7 @@ export const practiceAreas: PracticeArea[] = [
         question:
           "Can Lawson Forensic handle self-employed earnings in PI claims?",
         answer:
-          "Yes. Self-employed and owner-managed business earnings require specific forensic analysis: establishing pre-incident maintainable earnings from tax returns and business records, addressing business trajectory, and analysing any business impact separate from the personal injury.",
+          "Yes. Self-employed and owner-managed business earnings require specific forensic analysis: establishing pre-incident maintainable earnings from tax returns and business records, addressing business trajectory, and analyzing any business impact separate from the personal injury.",
       },
     ],
   },
@@ -144,7 +147,11 @@ export const practiceAreas: PracticeArea[] = [
     title: "Bankruptcy & Insolvency",
     shortDescription:
       "Solvency analysis, fraudulent transfers, preferences, fiduciary duty, and bankruptcy litigation support.",
-    h1: "Bankruptcy & Insolvency",
+    // Previously: h1: "Bankruptcy & Insolvency",
+    h1: "Bankruptcy forensic accountant and solvency expert",
+    metaTitle: "Bankruptcy Forensic Accountant and Solvency Expert",
+    metaDescription:
+      "How a forensic accountant tests solvency in bankruptcy cases, with a worked example, and what is needed for fraudulent transfer and preference claims.",
     paragraphs: [
       "Lawson Forensic provides independent forensic accounting analysis in bankruptcy and insolvency matters, including solvency analysis at key dates, fraudulent transfer claims under the Bankruptcy Code, preference actions, fiduciary duty and breach of duty analysis, and trustee or creditor committee support.",
       "We accept retentions from trustees, creditors' committees, creditors, and debtor defense teams. Our work typically establishes the entity's financial position at relevant dates, supporting fraudulent transfer claims or defenses, asset values for transaction challenges, and comparison of claims in preference proceedings.",

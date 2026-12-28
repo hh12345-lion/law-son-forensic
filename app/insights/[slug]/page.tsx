@@ -76,7 +76,7 @@ export default async function InsightArticlePage({ params }: Props) {
           links={getInsightRelatedLinks(slug)}
         />
         <p className="mt-10 text-body">
-          To discuss an instruction,{" "}
+          To discuss an engagement,{" "}
           <Link href="/contact" className="font-semibold text-copper hover:underline">
             contact Lawson Forensic
           </Link>

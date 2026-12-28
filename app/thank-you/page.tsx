@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 
 export const metadata = buildMetadata({
   title: "Thank You | Lawson Forensic",
-  description: "Your enquiry has been received. Lawson Forensic will be in touch about the next steps.",
+  description: "Your inquiry has been received. Lawson Forensic will be in touch about the next steps.",
   path: "/thank-you",
   noindex: true,
   nofollow: true,

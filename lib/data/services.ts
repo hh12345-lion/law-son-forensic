@@ -1,4 +1,5 @@
 import type { FAQ } from "./faq";
+import { depth } from "./depth";
 
 export type ServiceContentBlock =
   | { type: "prose"; heading?: string; paragraphs: string[] }
@@ -8,11 +9,14 @@ export type ServiceContentBlock =
       heading: string;
       columns: string[];
       rows: string[][];
-    };
+    }
+  | { type: "sources"; heading: string; links: { label: string; href: string }[] };
 
 export type Service = {
   id: string;
   title: string;
+  /** Page heading, when it should say more than the menu name. */
+  h1?: string;
   description: string;
   metaTitle: string;
   metaDescription: string;
@@ -23,11 +27,14 @@ export const services: Service[] = [
   {
     id: "expert-witness",
     title: "Expert Witness Reports",
+    h1: "Forensic accountant expert witness",
     description:
       "Independent forensic accounting expert witness reports for federal and state litigation, arbitration, and dispute resolution.",
-    metaTitle: "Expert Witness Reports | Lawson Forensic USA",
+    // Previously: metaTitle: "Expert Witness Reports | Lawson Forensic USA",
+    metaTitle: "Forensic Accountant Expert Witness",
     metaDescription:
-      "Forensic accounting expert witness reports for U.S. civil, commercial, and family litigation. Daubert-ready methodology and clear courtroom testimony.",
+      // Previously: "Forensic accounting expert witness reports for U.S. civil, commercial, and family litigation. Daubert-ready methodology and clear courtroom testimony."
+      "What a forensic accountant expert witness does, what a federal expert report must contain, and how Rule 702 and Daubert challenges work.",
     blocks: [
       {
         type: "prose",
@@ -62,8 +69,10 @@ export const services: Service[] = [
         heading: "The Expert Report Process",
         columns: ["Stage", "Lawson Forensic Action", "Typical Timeline"],
         rows: [
-          ["Initial enquiry", "Assess scope, check conflicts, confirm availability", "Same day"],
-          ["Engagement letter", "Review scope, raise queries if needed", "Within 2 days"],
+          // Previously: ["Initial inquiry", "Assess scope, check conflicts, confirm availability", "Same day"],
+          ["Initial inquiry", "Assess scope, check conflicts, confirm availability", "Before retention"],
+          // Previously: ["Engagement letter", "Review scope, raise queries if needed", "Within 2 days"],
+          ["Engagement letter", "Review scope, raise queries if needed", "Before work starts"],
           ["Document review", "Analyze financial records and supporting materials", "1 to 4 weeks"],
           ["Draft report", "Prepare expert report for review", "2 to 4 weeks"],
           ["Finalize", "Incorporate factual corrections, finalize", "1 to 2 weeks"],
@@ -82,11 +91,14 @@ export const services: Service[] = [
   {
     id: "fraud-investigation",
     title: "Fraud Investigation",
+    h1: "Fraud investigation for law firms and businesses",
     description:
       "Independent forensic investigations into suspected fraud, embezzlement, and financial misconduct for U.S. counsel and businesses.",
-    metaTitle: "Fraud Investigation | Lawson Forensic USA",
+    // Previously: metaTitle: "Fraud Investigation | Lawson Forensic USA",
+    metaTitle: "Fraud Investigation Accountant for Law Firms",
     metaDescription:
-      "Independent forensic fraud investigations for law firms and businesses, with evidence-quality reporting and attorney-client privilege where engaged through counsel.",
+      // Previously: "Independent forensic fraud investigations for law firms and businesses, with evidence-quality reporting and attorney-client privilege where engaged through counsel."
+      "How forensic accountants investigate fraud for law firms: common schemes and tests, first steps to protect evidence, and how the loss is measured.",
     blocks: [
       {
         type: "prose",
@@ -126,11 +138,14 @@ export const services: Service[] = [
   {
     id: "asset-tracing",
     title: "Asset Tracing",
+    h1: "Asset tracing and commingled funds",
     description:
       "Tracing diverted funds and reconstructing financial flows to support recovery and forfeiture proceedings.",
-    metaTitle: "Asset Tracing | Lawson Forensic USA",
+    // Previously: metaTitle: "Asset Tracing | Lawson Forensic USA",
+    metaTitle: "Asset Tracing Expert: Commingled Funds and Hidden Assets",
     metaDescription:
-      "Forensic asset tracing and fund flow reconstruction for civil fraud recovery, bankruptcy, and commercial disputes in the United States.",
+      // Previously: "Forensic asset tracing and fund flow reconstruction for civil fraud recovery, bankruptcy, and commercial disputes in the United States."
+      "How a forensic accountant traces commingled funds, with a worked example of three tracing methods, the records to request and signs of hidden assets.",
     blocks: [
       {
         type: "prose",
@@ -154,11 +169,14 @@ export const services: Service[] = [
   {
     id: "business-valuation",
     title: "Business Valuation",
+    h1: "Business valuation expert witness",
     description:
       "Contentious business and equity valuations with clear, litigation-ready methodology for disputes and marital dissolution.",
-    metaTitle: "Business Valuation | Lawson Forensic USA",
+    // Previously: metaTitle: "Business Valuation | Lawson Forensic USA",
+    metaTitle: "Business Valuation Expert Witness for Litigation",
     metaDescription:
-      "Contentious business, share, and partnership valuations with transparent, court-ready methodology for U.S. litigation.",
+      // Previously: "Contentious business, share, and partnership valuations with transparent, court-ready methodology for U.S. litigation."
+      "How a business valuation expert witness works: fair value and fair market value, the three approaches, discounts, and a worked example.",
     blocks: [
       {
         type: "prose",
@@ -183,11 +201,14 @@ export const services: Service[] = [
   {
     id: "loss-quantification",
     title: "Loss & Damages Quantification",
+    h1: "Lost profits and damages expert",
     description:
       "Loss of profits, business interruption, consequential damages, and commercial dispute quantum analysis.",
-    metaTitle: "Loss & Damages Quantification | Lawson Forensic USA",
+    // Previously: metaTitle: "Loss & Damages Quantification | Lawson Forensic USA",
+    metaTitle: "Lost Profits Expert Witness and Damages Calculation",
     metaDescription:
-      "Loss of profits, business interruption, and damages quantification for commercial disputes and insurance claims in the United States.",
+      // Previously: "Loss of profits, business interruption, and damages quantification for commercial disputes and insurance claims in the United States."
+      "How lost profits damages are calculated, with a worked example, the main methods, and the mistakes that get lost profits reports challenged.",
     blocks: [
       {
         type: "prose",
@@ -198,7 +219,8 @@ export const services: Service[] = [
       },
       {
         type: "list",
-        heading: "Common instructions",
+        // Previously: heading: "Common instructions",
+        heading: "Common assignments",
         items: [
           "Loss of profits following breach of contract",
           "Business interruption and consequential damages",
@@ -212,11 +234,14 @@ export const services: Service[] = [
   {
     id: "family-matrimonial",
     title: "Family & Marital Dissolution Accounting",
+    h1: "Forensic accountant for divorce",
     description:
       "Marital dissolution financial analysis, business valuation, income reconstruction, and hidden asset investigation.",
-    metaTitle: "Marital Dissolution Forensic Accounting | Lawson Forensic USA",
+    // Previously: metaTitle: "Marital Dissolution Forensic Accounting | Lawson Forensic USA",
+    metaTitle: "Divorce Forensic Accountant: Income and Business Value",
     metaDescription:
-      "Forensic accounting for marital dissolution: business valuation, income analysis, lifestyle review, and hidden asset investigation.",
+      // Previously: "Forensic accounting for marital dissolution: business valuation, income analysis, lifestyle review, and hidden asset investigation."
+      "What a forensic accountant does in a divorce: finding real income, valuing a business, personal goodwill, and checking spending for hidden assets.",
     blocks: [
       {
         type: "prose",
@@ -242,6 +267,15 @@ export const services: Service[] = [
 
 export function getService(id: string): Service | undefined {
   return services.find((s) => s.id === id);
+}
+
+/** Page content: the service's own blocks, then the guidance in depth.ts. */
+export function getServiceBlocks(service: Service): ServiceContentBlock[] {
+  return [...service.blocks, ...(depth[service.id]?.blocks ?? [])];
+}
+
+export function getServiceFaqs(id: string): FAQ[] {
+  return depth[id]?.faqs ?? [];
 }
 
 export function servicePath(id: string): string {

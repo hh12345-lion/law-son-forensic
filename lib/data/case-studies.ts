@@ -15,7 +15,7 @@ export const caseStudies: CaseStudy[] = [
     instruction:
       "Appointed jointly retained expert to value the business at fair value and to assess whether alleged financial misconduct affected the valuation.",
     approach:
-      "Analysed five years of financial statements and management information; investigated contested owner compensation and related-party transactions; applied income approach methodology with adjustments for identified add-backs.",
+      "Analyzed five years of financial statements and management information; investigated contested owner compensation and related-party transactions; applied income approach methodology with adjustments for identified add-backs.",
     outcome:
       "The expert report produced a higher valuation than the majority's position had suggested and identified significant unjustified owner compensation treated as an add-back. The matter settled at mediation.",
   },
@@ -38,20 +38,24 @@ export const caseStudies: CaseStudy[] = [
     instruction:
       "Engaged through counsel under attorney-client privilege to investigate financial records and produce an evidence-quality report quantifying the alleged loss.",
     approach:
-      "Analysed bank statements, accounting records, and payment approval workflows; traced fund flows from company accounts to related third-party accounts; reconstructed the fraud chronology and quantified total loss.",
+      "Analyzed bank statements, accounting records, and payment approval workflows; traced fund flows from company accounts to related third-party accounts; reconstructed the fraud chronology and quantified total loss.",
     outcome:
       "The investigation identified a total loss significantly larger than initially suspected. The expert report supported a successful TRO application and formed the basis for civil recovery litigation.",
   },
   {
     title:
-      "Civil Forfeiture: Challenging the Government's Benefit Calculation",
+      // Previously: "Civil Forfeiture: Challenging the Government's Benefit Calculation",
+      "Criminal Forfeiture: Challenging the Government's Proceeds Figure",
     background:
-      "A defendant convicted in a fraudulent investment scheme faced a civil forfeiture proceeding. The government alleged a benefit figure substantially higher than defence counsel considered accurate.",
+      // Previously: "A defendant convicted in a fraudulent investment scheme faced a civil forfeiture proceeding. The government alleged a benefit figure substantially higher than defence counsel considered accurate.",
+      "A defendant convicted in a fraudulent investment scheme faced a criminal forfeiture money judgment. The government alleged a proceeds figure substantially higher than defense counsel considered accurate.",
     instruction:
-      "Retained by defence counsel to review and challenge the government's benefit calculation and asset tracing analysis.",
+      // Previously: "Retained by defence counsel to review and challenge the government's benefit calculation and asset tracing analysis.",
+      "Retained by defense counsel to review and challenge the government's proceeds calculation and asset tracing analysis.",
     approach:
-      "Reviewed the government's financial analysis in detail; identified legitimate business receipts incorrectly categorised as criminal proceeds; traced the source of key assets to lawful income; produced an expert report for the forfeiture hearing.",
+      "Reviewed the government's financial analysis in detail; identified legitimate business receipts incorrectly categorized as criminal proceeds; traced the source of key assets to lawful income; produced an expert report for the forfeiture hearing.",
     outcome:
-      "The Lawson Forensic report identified a materially lower benefit figure. The forfeiture order was significantly below the government's initial calculation.",
+      // Previously: "The Lawson Forensic report identified a materially lower benefit figure. The forfeiture order was significantly below the government's initial calculation.",
+      "In this example, the report supports a lower proceeds figure, and the court sets the forfeiture amount below the government's first calculation.",
   },
 ];

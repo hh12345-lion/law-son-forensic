@@ -11,7 +11,8 @@ import { photoFor } from "@/lib/page-photos";
 export const metadata = buildMetadata({
   title: "About Lawson Forensic | U.S. Forensic Accounting Practice",
   description:
-    "Lawson Forensic is a specialist U.S. forensic accounting practice. Senior-led engagements, Daubert-ready expert reports, and a track record across commercial, family, and white-collar matters.",
+    // Previously: "Lawson Forensic is a specialist U.S. forensic accounting practice. Senior-led engagements, Daubert-ready expert reports, and a track record across commercial, family, and white-collar matters.",
+    "Lawson Forensic is a specialist U.S. forensic accounting practice. We provide senior-led engagements and expert reports for commercial, family, and white-collar matters.",
   path: "/about",
 });
 
@@ -45,14 +46,14 @@ export default function AboutPage() {
           </p>
           <p>
             We work with law firms across the {SITE_REGION} on expert witness
-            instructions in commercial, family, and white-collar matters. We also
+            engagements in commercial, family, and white-collar matters. We also
             work directly with businesses and insurers who need independent
             forensic accounting support without the overhead of a large firm.
           </p>
 
           <h2>Our Approach</h2>
           <p>
-            We do not take instructions we cannot serve well. Before accepting
+            We do not take engagements we cannot serve well. Before accepting
             any engagement, we assess whether we have the specific expertise the
             case requires, and if not, we say so.
           </p>
@@ -77,12 +78,12 @@ export default function AboutPage() {
           </p>
 
           <h2>Scope of Practice</h2>
-          <p>We accept instructions across:</p>
+          <p>We accept engagements across:</p>
           <ul>
             <li>Commercial litigation (federal and state courts)</li>
             <li>Shareholder and partnership disputes</li>
             <li>Marital dissolution and family court matters</li>
-            <li>White-collar defence and civil forfeiture</li>
+            <li>White-collar defense and civil forfeiture</li>
             <li>Arbitration (AAA, JAMS, ICC)</li>
             <li>SEC, DOJ, and IRS-related matters</li>
             <li>Private and pre-litigation investigations</li>
@@ -91,8 +92,8 @@ export default function AboutPage() {
       </Section>
 
       <CTASection
-        title="Discuss Your Instruction"
-        buttonText="Discuss Your Instruction"
+        title="Discuss Your Engagement"
+        buttonText="Discuss Your Engagement"
       />
     </>
   );
