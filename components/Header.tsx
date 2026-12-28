@@ -40,7 +40,7 @@ const mobileGroups = [
     links: [
       { href: "/about", label: "About" },
       { href: "/how-we-work", label: "How We Work" },
-      { href: "/qualifications-accreditations", label: "Qualifications" },
+      { href: "/qualifications-accreditations", label: "Evidence Standards" },
     ],
   },
   {

@@ -8,7 +8,7 @@ import { practiceAreas } from "@/lib/data/practice-areas";
 const firmLinks = [
   { href: "/about", label: "About" },
   { href: "/how-we-work", label: "How We Work" },
-  { href: "/qualifications-accreditations", label: "Qualifications" },
+  { href: "/qualifications-accreditations", label: "Evidence Standards" },
   { href: "/case-studies", label: "Example Engagements" },
   { href: "/insights", label: "Insights" },
   { href: "/blog", label: "Blog" },

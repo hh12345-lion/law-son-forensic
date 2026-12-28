@@ -7,9 +7,11 @@ import { CTASection } from "@/components/CTASection";
 import { photoFor } from "@/lib/page-photos";
 
 export const metadata = buildMetadata({
-  title: "Qualifications & Accreditations | Lawson Forensic USA",
+  // Previously: title: "Qualifications & Accreditations | Lawson Forensic USA"
+  title: "Expert Evidence Standards | Lawson Forensic USA",
   description:
-    "Lawson Forensic's professional credentials: CPA, CFF, CFE, business valuation accreditation, and U.S. expert witness qualifications.",
+    // Previously: listed professional credentials that are not held.
+    "The rules our expert reports are prepared to: Federal Rule of Evidence 702, Federal Rule of Civil Procedure 26 and state expert evidence rules.",
   path: "/qualifications-accreditations",
 });
 
@@ -20,22 +22,23 @@ export default function QualificationsPage() {
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
           {
-            name: "Qualifications",
+            name: "Expert Evidence Standards",
             path: "/qualifications-accreditations",
           },
         ])}
       />
       <PageHero
         photo={photoFor("/qualifications-accreditations")}
-        title="Qualifications & Accreditations"
+        title="Expert Evidence Standards"
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Qualifications" },
+          { label: "Expert Evidence Standards" },
         ]}
       />
 
       <Section>
         <Prose>
+          {/* Removed 28 December 2026 at the owner's request: these credentials and memberships are not held.
           <h2>Professional Qualifications</h2>
           <h3>CPA (Certified Public Accountant)</h3>
           <p>
@@ -80,26 +83,41 @@ export default function QualificationsPage() {
             Affiliation with valuation and forensic accounting communities
             supporting court-facing business valuation work.
           </p>
+          */}
 
-          <h2>Expert Witness Standards</h2>
+          <h2>Court rules we work to</h2>
           <h3>Federal Rule of Evidence 702</h3>
           <p>
             Expert reports are prepared to meet FRE 702 and Daubert standards,
             with transparent methodology, reliable data, and conclusions tied to
             the facts of the case.
           </p>
+          <h3>Federal Rule of Civil Procedure 26</h3>
+          <p>
+            In federal civil cases, an expert&apos;s written report must set out
+            every opinion and the reasons for it, the facts considered, the
+            expert&apos;s own qualifications, past testimony, and fees.
+          </p>
           <h3>State Expert Evidence Rules</h3>
           <p>
             We comply with applicable state expert evidence rules and court
             requirements in the jurisdictions where we are retained.
           </p>
+          <h2>Before you retain an expert</h2>
+          <p>
+            Ask for the CV of the person who would sign the report. Check any
+            license or credential with the body that issued it, and ask about
+            past testimony and conflicts of interest.
+          </p>
 
+          {/* Removed 28 December 2026: not confirmed.
           <h2>Continuing Professional Development</h2>
           <p>
             Lawson Forensic maintains active professional development, staying
             current with accounting standards, procedural rules, relevant case
             law, and forensic methodology developments.
           </p>
+          */}
         </Prose>
       </Section>
 

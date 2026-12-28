@@ -64,6 +64,7 @@ export default function AboutPage() {
             expert evidence standards.
           </p>
 
+          {/* Removed 28 December 2026 at the owner's request: these credentials are not held.
           <h2>Qualifications &amp; Accreditations</h2>
           <ul>
             <li>CPA (Certified Public Accountant)</li>
@@ -75,6 +76,15 @@ export default function AboutPage() {
             <Link href="/qualifications-accreditations" className="text-copper hover:underline">
               View full qualifications and accreditations
             </Link>
+          </p>
+          */}
+
+          <p>
+            See the{" "}
+            <Link href="/qualifications-accreditations" className="text-copper hover:underline">
+              evidence rules our reports are prepared to
+            </Link>
+            .
           </p>
 
           <h2>Scope of Practice</h2>

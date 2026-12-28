@@ -85,6 +85,6 @@ export function getFaqRelatedLinks(): InternalLink[] {
     { href: "/how-we-work", label: "How we work" },
     { href: "/practice-areas", label: "Practice areas" },
     { href: "/services/expert-witness", label: "Expert witness services" },
-    { href: "/qualifications-accreditations", label: "Qualifications" },
+    { href: "/qualifications-accreditations", label: "Evidence Standards" },
   ];
 }
