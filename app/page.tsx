@@ -27,7 +27,8 @@ export const metadata = buildMetadata({
 const pillars = [
   {
     title: "Senior-led",
-    text: "Every engagement is led by a senior forensic accountant with direct trial and deposition experience, not delegated to junior staff after the initial consultation.",
+    // Previously: text: "Every engagement is led by a senior forensic accountant with direct trial and deposition experience, not delegated to junior staff after the initial consultation.",
+    text: "Every engagement is led by a senior forensic accountant, not delegated to junior staff after the initial consultation.",
   },
   {
     title: "Court-ready",
