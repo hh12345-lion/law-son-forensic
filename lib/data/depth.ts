@@ -132,6 +132,11 @@ export const depth: Record<string, Depth> = {
           "Claiming both lost profits and the lost value of the same business",
         ],
       },
+      {
+        type: "sources",
+        heading: "Read our guide",
+        links: [{ label: "How to assess a lost profits damages model in commercial litigation", href: "/blog/how-to-assess-lost-profits-damages-model-commercial" }],
+      },
     ],
     faqs: [
       { question: "Can a new business claim lost profits?", answer: "In many states it can, if there is enough evidence. The expert may use signed contracts, the owner's record in similar businesses or a comparable company. Counsel should check the rule in the state concerned." },
